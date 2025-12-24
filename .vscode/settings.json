@@ -1,0 +1,11 @@
+{
+    "python.defaultInterpreterPath": "/isaac-sim/python.sh",
+    "python.analysis.extraPaths": [
+        "/isaac-sim/exts/isaacsim.core",
+        "/isaac-sim/exts/isaacsim.core.api",
+        "/isaac-sim/exts/isaacsim.core.utils",
+        "/isaac-sim/exts/isaacsim.simulation_app"
+    ],
+    "python.analysis.useLibraryCodeForTypes": true,
+    "python.analysis.typeCheckingMode": "basic"
+}
